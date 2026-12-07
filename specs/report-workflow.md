@@ -51,8 +51,6 @@ Repeated entries: If the same transaction ID appears more than once with identic
 
 ## Expected results
 
-Enter whole numbers in cents, without dollar signs or commas.
-
 | Account ID | Entry count | Net sales in cents |
 |------------|-------------|--------------------|
 | A100       | 3           | 18000              |
