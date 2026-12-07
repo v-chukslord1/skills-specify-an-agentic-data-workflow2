@@ -14,7 +14,6 @@ The data/sales-transactions.csv file contains sales and return transactions, inc
 
 ## Outputs
 
-TODO: 
 The customer account report will be saved as reports/customer-account-report.csv and should contain every customer account, its account ID, account type, region, number of September sales and returns, and net sales in cents. Customers with no September activity must also be included, with their transaction counts and net sales set to zero.
 
 The exceptions report will be saved as reports/exceptions.csv and should contain sales and return transactions whose customer account IDs do not match any account in the customer list. Preserve each transaction's original ID, account ID, date, amount, and sign so Finance can investigate the entries.
