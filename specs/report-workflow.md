@@ -31,13 +31,13 @@ The business analyst must check and approve the report before the pull request i
 
 ## How to prepare the report
 
-Reporting period: Include only transactions dated September 1 through September 30, 2026, inclusive. Exclude all transactions dated before September 1 or after September 30, 2026.
+**Reporting period**: Include only transactions dated September 1 through September 30, 2026, inclusive. Exclude all transactions dated before September 1 or after September 30, 2026.
 
-Sales and returns: Use the amount_cents values exactly as provided in the sales file. Positive amounts represent sales and negative amounts represent returns. Calculate net sales by adding all transaction amounts, keeping returns negative. Count returns as entries. Do not convert amounts to dollars or change their signs.
+**Sales and returns**: Use the amount_cents values exactly as provided in the sales file. Positive amounts represent sales and negative amounts represent returns. Calculate net sales by adding all transaction amounts, keeping returns negative. Count returns as entries. Do not convert amounts to dollars or change their signs.
 
-Customers: Match transactions to customers using their account IDs. Include every customer from the customer account file in the customer report, even if they have no September transactions. Set the entry count and net sales to zero for customers without September activity.
+**Customers**: Match transactions to customers using their account IDs. Include every customer from the customer account file in the customer report, even if they have no September transactions. Set the entry count and net sales to zero for customers without September activity.
 
-Repeated entries: If the same transaction ID appears more than once with identical details, count it only once. If the same transaction ID appears with different details, stop processing and request clarification. Do not choose one version or count conflicting versions.
+**Repeated entries**: If the same transaction ID appears more than once with identical details, count it only once. If the same transaction ID appears with different details, stop processing and request clarification. Do not choose one version or count conflicting versions.
 
 ## Unmatched customers
 
