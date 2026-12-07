@@ -55,13 +55,11 @@ Enter whole numbers in cents, without dollar signs or commas.
 
 | Account ID | Entry count | Net sales in cents |
 |------------|-------------|--------------------|
-| A100       | TODO        | TODO               |
-| A200       | TODO        | TODO               |
-
-
+| A100       | 3           | 18000              |
+| A200       | 2           | 4000               |
 
 | Check                 | Expected amount in cents |
 |-----------------------|--------------------------|
-| Known customers       | TODO                     |
-| Unmatched customers   | TODO                     |
-| All September entries | TODO                     |
+| Known customers       | 22800                    |
+| Unmatched customers   | 2750                     |
+| All September entries | 25550                    |
